@@ -15,9 +15,12 @@ const Home = () => {
 
       {/* SEO and metadata */}
       <Head>
-        <title>AutoFlow – React & Next.js Template for Automation & Industrial Solutions</title>
-        <meta name="description" content="" />
-        <link rel="canonical" href="https://autoflow.com/" />
+        <title>Digital Visitor Pass Mobile App</title>
+        <meta
+          name="description"
+          content="Deliver a touchless visitor check-in experience with QR code passes, pre-registration, and compliance-ready reporting."
+        />
+        <link rel="canonical" href="https://digital-visitor-pass.com/" />
       </Head>
 
       {/* Main content wrapper */}
@@ -29,8 +32,8 @@ const Home = () => {
         <section className="wrapper">
           <div className="container py-12 py-md-14">
             <About
-              headingH1="Automation Solutions Provider"
-              para="Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid est labore tempore at repellat natus quos, blanditiis sapiente facilis voluptates dignissimos quae amet, culpa magni nulla nam. Unde, est quasi? Repudiandae dolore optio reprehenderit ut laborum cum assumenda ipsa quaerat fugiat earum labore commodi vero, architecto repellat veniam provident placeat voluptatibus illo vitae necessitatibus. Provident, doloribus necessitatibus ad autem ipsa iste voluptatem totam quisquam, expedita consequuntur alias dolorum praesentium reprehenderit at? Non magni explicabo unde, cupiditate quam qui, aliquam maxime, sit sed quibusdam libero dolor."
+              headingH1="Simplify Visitor Check-In"
+              para="Deliver a modern lobby experience with a mobile-first visitor pass platform. Pre-register guests, capture IDs, and send QR code passes before arrival. Hosts receive instant notifications while security teams stay compliant with real-time visitor logs and analytics."
               imgPosition="left"
               src="/img/home/automation-solutions-provider.webp"
             />
@@ -42,7 +45,7 @@ const Home = () => {
           <div className="container py-12 py-md-14">
             <div className="row mb-4">
               <div className="d-flex flex-column align-items-start justify-content-center">
-                <h2 className="fs-46 text-center">Explore Our Range of Automation Products</h2>
+                <h2 className="fs-46 text-center">Explore Key Visitor Pass Features</h2>
               </div>
             </div>
             <hr className="m-0 text-muted" />
