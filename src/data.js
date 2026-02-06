@@ -1,27 +1,27 @@
 export const products = [
   {
     id: 1,
-    title: 'Programmable Logic Controllers (PLCs)',
+    title: 'QR Code Visitor Passes',
     sec1Img: '/img/products/programmable-logic-controllers.webp'
   },
   {
     id: 2,
-    title: 'Human Machine Interfaces (HMIs)',
+    title: 'Pre-Registration Workflows',
     sec1Img: '/img/products/human-machine-interfaces.webp'
   },
   {
     id: 3,
-    title: 'Variable Frequency Drives (VFDs)',
+    title: 'ID Verification & Photo Capture',
     sec1Img: '/img/products/variable-frequency-drives.webp'
   },
   {
     id: 4,
-    title: 'Servo Motors & Drives',
+    title: 'Instant Host Notifications',
     sec1Img: '/img/products/servo-motors-and-drives.webp'
   },
   {
     id: 5,
-    title: 'Control Panel',
+    title: 'Compliance & Visitor Analytics',
     sec1Img: '/img/products/control-panel.webp'
   }
 ];
@@ -36,38 +36,43 @@ export const usefulLinks = [
 export const homeCardSlider = [
   {
     id: 1,
-    title: 'Programmable Logic Controllers (PLCs)',
+    title: 'QR Code Visitor Passes',
     img: '/img/products/programmable-logic-controllers.webp',
-    url: 'programmable-logic-controllers'
+    url: 'qr-code-visitor-passes'
   },
   {
     id: 2,
-    title: 'Human-Machine Interfaces (HMIs)',
+    title: 'Pre-Registration Workflows',
     img: '/img/products/human-machine-interfaces.webp',
-    url: 'human-machine-interfaces'
+    url: 'pre-registration-workflows'
   },
   {
     id: 3,
-    title: 'Variable Frequency Drives (VFDs)',
+    title: 'ID Verification & Photo Capture',
     img: '/img/products/variable-frequency-drives.webp',
-    url: 'variable-frequency-drives'
+    url: 'id-verification-photo-capture'
   },
   {
     id: 4,
-    title: 'Servo Motors & Drivers',
+    title: 'Instant Host Notifications',
     img: '/img/products/servo-motors-and-drives.webp',
-    url: 'servo-motors-and-drives'
+    url: 'instant-host-notifications'
   },
 
-  { id: 5, title: 'Control Panels', img: '/img/products/control-panel.webp', url: 'control-panel' }
+  {
+    id: 5,
+    title: 'Compliance & Visitor Analytics',
+    img: '/img/products/control-panel.webp',
+    url: 'compliance-visitor-analytics'
+  }
 ];
 
 export const hero = [
   {
     image: '/img/home/hero-slide-1.webp',
-    title: 'Tailored Automation Solutions',
+    title: 'Digital Visitor Pass Mobile App',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid est labore tempore at repellat natus quos, blanditiis sapiente facilis voluptates dignissimos quae amet, culpa magni nulla nam. Unde, est quasi? Repudiandae dolore optio reprehenderit ut laborum cum assumenda ipsa quaerat fugiat earum labore commodi vero, architecto repellat veniam provident placeat voluptatibus.',
+      'Delight guests with a fast, touchless check-in flow and modern QR code passes. Reduce lobby bottlenecks while keeping every visit secure and compliant.',
     animation: 'slideInUp',
     delay: '1s',
     delay2: '2s',
@@ -75,9 +80,9 @@ export const hero = [
   },
   {
     image: '/img/home/hero-slide-2.webp',
-    title: 'Expert Installation & Support',
+    title: 'Smarter Pre-Registration',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid est labore tempore at repellat natus quos, blanditiis sapiente facilis voluptates dignissimos quae amet, culpa magni nulla nam. Unde, est quasi? Repudiandae dolore optio reprehenderit ut laborum cum assumenda ipsa quaerat fugiat earum labore commodi vero.',
+      'Invite visitors ahead of time, capture IDs, and automate approval workflows from any device. Hosts get instant alerts when guests arrive.',
     animation: 'zoomIn',
     delay: '1s',
     delay2: '2s',
@@ -85,9 +90,9 @@ export const hero = [
   },
   {
     image: '/img/home/hero-slide-3.webp',
-    title: 'Advanced Cleaning Solutions',
+    title: 'Compliance-Ready Insights',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid est labore tempore at repellat natus quos, blanditiis sapiente facilis voluptates dignissimos quae amet, culpa magni nulla nam. Unde, est quasi? Repudiandae dolore optio reprehenderit ut laborum cum assumenda ipsa quaerat fugiat.',
+      'Track every visit with real-time dashboards, audit-ready logs, and exportable reports. Keep your facilities safe without extra paperwork.',
     animation: 'slideInDown',
     delay: '1s',
     delay2: '2s',

@@ -16,7 +16,7 @@ const Topbar = () => {
       >
         {/* Left text section */}
         <div className="d-flex flex-row align-items-center justify-content-center me-10  text-white ps-3">
-          Automation solution that you can trust
+          Digital visitor access you can trust
         </div>
 
         {/* Social media icons */}
@@ -48,7 +48,7 @@ const Topbar = () => {
 
         {/* Call to action button */}
         <NextLink
-          title="Book Now"
+          title="Request Demo"
           href="#"
           className="btn btn-sm primary-bg text-white rounded-0"
         />

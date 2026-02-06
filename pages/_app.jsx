@@ -48,19 +48,28 @@ function MyApp({ Component, pageProps }) {
       <Head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>AutoFlow – Next.js Website Template for Automation & Industrial Companies</title>
+        <title>Digital Visitor Pass Mobile App</title>
 
-        <meta name="description" content="Free Next.js template for automation, robotics, industrial service websites - built with Bootstrap." />
+        <meta
+          name="description"
+          content="Digital Visitor Pass Mobile App for touchless check-in, QR code passes, and compliance-ready visitor analytics."
+        />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="AutoFlow – Next.js Website Template for Automation & Industrial Companies" />
-        <meta property="og:description" content="Free Next.js template for automation, robotics, industrial service websites - built with Bootstrap." />
-        <meta property="og:url" content="https://themixly.com/themes/automation-solutions-react-nextjs-template/" />
+        <meta property="og:title" content="Digital Visitor Pass Mobile App" />
+        <meta
+          property="og:description"
+          content="Deliver a fast, secure visitor experience with mobile pre-registration, host alerts, and audit-ready reporting."
+        />
+        <meta property="og:url" content="https://digital-visitor-pass.com/" />
         <meta property="og:image" content="https://themixly.com/wp-content/uploads/2025/07/image-2-scaled.jpg" />
         <meta property="og:image:secure_url" content="https://themixly.com/wp-content/uploads/2025/07/image-2-scaled.jpg" />
 
         <meta name="twitter:card" content="https://themixly.com/wp-content/uploads/2025/07/image-2-scaled.jpg" />
-        <meta name="twitter:title" content="AutoFlow – Next.js Website Template for Automation & Industrial Companies" />
-        <meta name="twitter:description" content="Free Next.js template for automation, robotics, industrial service websites - built with Bootstrap." />
+        <meta name="twitter:title" content="Digital Visitor Pass Mobile App" />
+        <meta
+          name="twitter:description"
+          content="Touchless visitor check-in with QR code passes, automated approvals, and real-time analytics."
+        />
         <meta name="twitter:image" content="https://themixly.com/wp-content/uploads/2025/07/image-2-scaled.jpg" />
       </Head>
 
